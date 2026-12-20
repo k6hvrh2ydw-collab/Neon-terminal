@@ -1,0 +1,1 @@
+const e=t=>Math.min(.999999999999,Math.max(1e-12,t)),n=(t,s)=>t.reduce((c,a,o)=>c+(a-s[o])**2,0)/t.length,h=(t,s)=>{const c=e(t);return-(s*Math.log(c)+(1-s)*Math.log(1-c))},M=(t,s)=>-Math.log(Math.max(1e-12,t[s])),m=(t,s)=>2*(t-s),r=(t,s)=>{const c=e(t);return(c-s)/(c*(1-c))},d=(t,s)=>t.map((c,a)=>c-(a===s?1:0));export{d as a,h as b,M as c,m as d,r as e,n as m};

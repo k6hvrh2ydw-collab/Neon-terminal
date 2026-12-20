@@ -1,0 +1,1 @@
+const e=t=>t>=0?1/(1+Math.exp(-t)):Math.exp(t)/(1+Math.exp(t)),h=t=>{const a=e(t);return a*(1-a)},d=t=>t>0?t:0,r=t=>t>0?1:0,m=(t,a=.1)=>t>0?t:a*t,p=(t,a=.1)=>t>0?1:a,M=t=>Math.tanh(t),u=t=>1-Math.tanh(t)**2;function i(t){const a=Math.max(...t),n=t.map(s=>Math.exp(s-a)),o=n.reduce((s,c)=>s+c,0);return n.map(s=>s/o)}export{p as a,r as b,h as c,u as d,e,m as l,d as r,i as s,M as t};
